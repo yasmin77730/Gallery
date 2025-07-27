@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* أضيفي ده في index.css */
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
