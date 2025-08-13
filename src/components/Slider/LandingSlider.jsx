@@ -1,12 +1,11 @@
 
 /// src/components/Slider/LandingSlider.jsx
-import React from "react";
 import { useKeenSlider } from "keen-slider/react";
 import "keen-slider/keen-slider.min.css";
 
-import img1 from "../../../public/images/1.jpg";
-import img2 from "../../../public/images/2.jpg";
-import img3 from "../../../public/images/3.jpg";
+import img1 from "../../../public/images/11111.jpg";
+import img2 from "../../../public/images/2222.jpg";
+import img3 from "../../../public/images/3333.jpg";
 import { Link } from "react-router-dom";
 const slides = [
   {

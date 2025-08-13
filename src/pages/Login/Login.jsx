@@ -1,6 +1,6 @@
 import axios from "axios";
 import { useFormik } from "formik";
-import React, { useState } from "react";
+import  { useState } from "react";
 import toast from "react-hot-toast";
 import { useNavigate } from "react-router-dom";
 import * as Yup from "yup";
@@ -56,7 +56,7 @@ export default function Login() {
   });
 
   return (
-    <div className="max-w-md mx-auto mt-10 p-6 border rounded-lg shadow">
+    <div className="max-w-md mx-auto m-10 p-6 border rounded-lg shadow">
       <h1 className="text-2xl mb-4 font-bold text-center">Login</h1>
 
       <form onSubmit={formik.handleSubmit} className="space-y-4">

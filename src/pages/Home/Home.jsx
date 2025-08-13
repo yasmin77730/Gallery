@@ -1,7 +1,5 @@
 import React, { useEffect, useState } from "react";
 import Card from "../../components/Card/Card";
-import { Link } from "react-router-dom";
-import landImg from "../../../public/images/young-female-sitting-shopping-cart.png"
 import Loading from "../../components/Loading/Loading";
 import axios from "axios";
 
@@ -48,7 +46,7 @@ export default function Home() {
       method:"GET"
     }
   let {data}=  await axios.request(options)
-  console.log(data)
+
   setProducts(data);
   setSearchProduct(data)
     
