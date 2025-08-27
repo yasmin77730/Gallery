@@ -88,7 +88,7 @@ export default function Home() {
        <div className="flex justify-center items-center gap-4 my-6">
   <select
     onChange={(e) => setSortOption(e.target.value)}
-    className="border px-4 py-2 rounded text-gray-800"
+     className="border px-4 py-2 rounded text-gray-800"
   >
     <option value="">Sort By</option>
     <option value="price-asc">Price: Low to High</option>

@@ -46,7 +46,7 @@ export default function LandingSlider() {
       {slides.map((slide) => (
         <div
           key={slide.id}
-          className="keen-slider__slide h-[120vh] relative bg-cover bg-center"
+          className="keen-slider__slide h-screen md:h-[125vh] relative bg-cover bg-center"
           style={{ backgroundImage: `url(${slide.bg})` }}
         >
          <div
